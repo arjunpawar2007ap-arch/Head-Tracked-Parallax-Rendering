@@ -38,13 +38,7 @@ Tech Stack
 
 ---
 
-Demo
-
-> Add a short GIF or video here showing the parallax effect while moving your head.
-
----
-
-How It Works (High Level)
+How It Works 
 
 1. Webcam input is processed to detect the viewer’s face position
 2. The face position is normalized into a view offset
