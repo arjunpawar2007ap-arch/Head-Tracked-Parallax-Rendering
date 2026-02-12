@@ -1,4 +1,4 @@
-# Head-Tracked Parallax Rendering
+Head-Tracked Parallax Rendering
 
 A real-time **perceptual depth experiment** that simulates 3D parallax using live head tracking.
 
@@ -6,7 +6,7 @@ Instead of rotating or translating an entire 3D object, this project anchors par
 
 ---
 
-## 🧠 Core Idea
+Core Idea
 
 Traditional 3D motion moves the whole object or camera, which can amplify noise and jitter.
 
@@ -19,7 +19,7 @@ This technique improves perceptual realism while keeping motion smooth and stabl
 
 ---
 
-## ✨ Features
+Features
 
 - Real-time head tracking using a webcam
 - Anchored base geometry (no global object motion)
@@ -29,7 +29,7 @@ This technique improves perceptual realism while keeping motion smooth and stabl
 
 ---
 
-## 🛠 Tech Stack
+Tech Stack
 
 - **Python**
 - **OpenCV** — real-time face detection
@@ -38,13 +38,13 @@ This technique improves perceptual realism while keeping motion smooth and stabl
 
 ---
 
-## 📸 Demo
+Demo
 
 > Add a short GIF or video here showing the parallax effect while moving your head.
 
 ---
 
-## 🚀 How It Works (High Level)
+How It Works (High Level)
 
 1. Webcam input is processed to detect the viewer’s face position
 2. The face position is normalized into a view offset
@@ -56,7 +56,7 @@ No camera rotation or object translation is used for the effect.
 
 ---
 
-## ▶️ How to Run
+How to Run
 
 ### Requirements
 
@@ -74,23 +74,7 @@ Make sure your webcam is accessible.
 
 ---
 
-## 🧪 Why This Is Interesting
-
-- Demonstrates how **relative motion** is more perceptually convincing than absolute motion
-- Shows that depth can be simulated without full 3D transforms
-- Highlights the interaction between human perception and graphics techniques
-
----
-
-## 📚 Inspiration
-
-- Anamorphic art
-- Forced-perspective illusions
-- View-dependent rendering techniques in AR/VR
-
----
-
-## 🔮 Future Improvements
+Future Improvements
 
 - Temporal smoothing for face tracking
 - Shader-based vertex deformation
@@ -100,15 +84,9 @@ Make sure your webcam is accessible.
 
 ---
 
-## 📌 Notes
+Notes
 
-This project is intended as a **learning experiment** exploring perceptual graphics, not a physically accurate 3D renderer.
+This project is intended as a learning experiment exploring perceptual graphics, not a physically accurate 3D renderer.
 
 ---
-
-## 🧑‍💻 Author
-
-**Arjun Pawar**
-
-If you found this interesting, feel free to explore, fork, or reach out!
 
