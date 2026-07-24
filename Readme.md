@@ -1,4 +1,4 @@
-**Head-Tracked Parallax Rendering
+###Head-Tracked Parallax Rendering
 
 A real-time **perceptual depth experiment** that simulates 3D parallax using live head tracking.
 
@@ -6,7 +6,7 @@ Instead of rotating or translating an entire 3D object, this project anchors par
 
 ---
 
-##Core Idea
+###Core Idea
 
 Traditional 3D motion moves the whole object or camera, which can amplify noise and jitter.
 
@@ -19,7 +19,7 @@ This technique improves perceptual realism while keeping motion smooth and stabl
 
 ---
 
-##Features
+###Features
 
 - Real-time head tracking using a webcam
 - Anchored base geometry (no global object motion)
@@ -29,7 +29,7 @@ This technique improves perceptual realism while keeping motion smooth and stabl
 
 ---
 
-##Tech Stack
+###Tech Stack
 
 - **Python**
 - **OpenCV** — real-time face detection
@@ -38,7 +38,7 @@ This technique improves perceptual realism while keeping motion smooth and stabl
 
 ---
 
-##How It Works 
+###How It Works 
 
 1. Webcam input is processed to detect the viewer’s face position
 2. The face position is normalized into a view offset
@@ -50,7 +50,7 @@ No camera rotation or object translation is used for the effect.
 
 ---
 
-How to Run
+###How to Run
 
 ### Requirements
 
@@ -68,7 +68,7 @@ Make sure your webcam is accessible.
 
 ---
 
-##Future Improvements
+###Future Improvements
 
 - Temporal smoothing for face tracking
 - Shader-based vertex deformation
@@ -78,7 +78,7 @@ Make sure your webcam is accessible.
 
 ---
 
-##Notes
+###Notes
 
 This project is intended as a learning experiment exploring perceptual graphics, not a physically accurate 3D renderer.
 
