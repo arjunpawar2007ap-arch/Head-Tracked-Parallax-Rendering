@@ -1,4 +1,4 @@
-##Head-Tracked Parallax Rendering
+**Head-Tracked Parallax Rendering
 
 A real-time **perceptual depth experiment** that simulates 3D parallax using live head tracking.
 
